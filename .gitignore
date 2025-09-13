@@ -1,0 +1,27 @@
+Python
+pycache/
+*.py[cod]
+*$py.class
+
+Virtual environments
+.venv/
+env/
+venv/
+ENV/
+
+Streamlit
+.streamlit/
+
+LangChain-specific
+Local FAISS vector store
+vector_index_main.pkl
+
+Ollama-related files (if any are created locally)
+ollama_cache/
+
+IDE-specific files (e.g., VS Code)
+.vscode/
+
+Operating System Files
+.DS_Store
+Thumbs.db
